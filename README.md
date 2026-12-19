@@ -43,12 +43,12 @@
 
 <div align="center">
 
-| Nombre | Rol en el equipo |
-|---|---|
-| **Pedro Cobos** | Equipo 2 · 2º DAW |
-| **Fernando Ródenas** | Equipo 2 · 2º DAW |
-| **Álvaro Peña** | Equipo 2 · 2º DAW |
-| **Pablo Carnero** | Equipo 2 · 2º DAW |
+| | Nombre | GitHub |
+|---|---|---|
+| 👑 | **Pedro Cobos** | [@PedroCobosLara](https://github.com/PedroCobosLara) |
+| 🌙 | **Fernando Ródenas** | [@nandorodenas](https://github.com/nandorodenas) |
+| ✨ | **Álvaro Peña** | [@Alvaroop390](https://github.com/Alvaroop390) |
+| 🎧 | **Pablo Carnero** | [@Pabloo1905](https://github.com/Pabloo1905) |
 
 **Proyecto de 2º de Desarrollo de Aplicaciones Web (Davante) · Curso 2026/2027 · Profesor: Jaime**
 
