@@ -43,14 +43,14 @@
 
 <div align="center">
 
-| | Nombre | GitHub |
-|---|---|---|
-| 👑 | **Pedro Cobos** | [@PedroCobosLara](https://github.com/PedroCobosLara) |
-| 🌙 | **Fernando Ródenas** | [@nandorodenas](https://github.com/nandorodenas) |
-| ✨ | **Álvaro Peña** | [@Alvaroop390](https://github.com/Alvaroop390) |
-| 🎧 | **Pablo Carnero** | [@Pabloo1905](https://github.com/Pabloo1905) |
+| Nombre | GitHub |
+|---|---|
+| **Pedro Cobos** | [@PedroCobosLara](https://github.com/PedroCobosLara) |
+| **Fernando Ródenas** | [@nandorodenas](https://github.com/nandorodenas) |
+| **Álvaro Peña** | [@Alvaroop390](https://github.com/Alvaroop390) |
+| **Pablo Carnero** | [@Pabloo1905](https://github.com/Pabloo1905) |
 
-**Proyecto de 2º de Desarrollo de Aplicaciones Web (Davante) · Curso 2026/2027 · Profesor: Jaime**
+**Proyecto del Equipo 2 de 2ºB de Desarrollo de Aplicaciones Web (Davante) · Curso 2026/2027 · Profesor: Jaime**
 
 </div>
 
@@ -196,6 +196,6 @@ Marca y nombre comercial: **NightPass**, con registro recomendado en la **OEPM**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0713,50:7C3AED,100:FF2E88&height=160&section=footer&text=La%20discoteca%20correcta%2C%20la%20oferta%20correcta&fontSize=28&fontColor=F5EEFC&fontAlignY=72&animation=fadeIn" width="100%" alt="NightPass"/>
 
-**🌙 NightPass · Equipo 2 · 2º DAW Davante · Málaga**
+**🌙 NightPass · Equipo 2 · 2ºB DAW Davante · Málaga**
 
 </div>
